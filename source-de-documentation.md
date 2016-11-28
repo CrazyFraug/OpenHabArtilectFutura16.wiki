@@ -16,7 +16,8 @@ Le logiciel est en java, ce qui le rend facilement compatible avec les différen
 
 site github:
 https://github.com/openhab/openhab/wiki
-le site github est plus fourni que le site officiel.
+
+le wiki sur le site github est plus fourni que le site officiel.
 
 
 
