@@ -55,7 +55,7 @@ http://www.hivemq.com/blog/mqtt-essentials/
 
 
 
-Il y a un autre blog, une bonne source d’information sur MQTT en particulier, et du réseau:
+Il y a un autre blog, une bonne source d’information sur le réseau et sur MQTT en particulier:
 http://www.steves-internet-guide.com/
 
 
